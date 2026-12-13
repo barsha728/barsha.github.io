@@ -653,6 +653,92 @@ body {
   }
 }
 
+/* ---------- EDUCATION & EXPERIENCE ---------- */
+
+.journey {
+  padding: 3.5rem 0 1rem;
+}
+
+.journey h2 {
+  text-align: center;
+  font-size: 1.3rem;
+  color: var(--color-primary);
+  margin: 0 0 2.2rem;
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.journey-col h3 {
+  margin: 0 0 1.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted-text);
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.4rem;
+  border-left: 2px solid var(--color-border);
+}
+
+.timeline li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding-bottom: 1.5rem;
+}
+
+.timeline li:last-child {
+  padding-bottom: 0;
+}
+
+/* dot on the line */
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.4rem - 6px);
+  top: 0.4rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 2px solid var(--color-primary);
+}
+
+/* filled dot = what you're doing now */
+.timeline li.current::before {
+  background: var(--color-primary);
+}
+
+.tl-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.tl-meta {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--color-muted-text);
+}
+
+@media (max-width: 700px) {
+  .journey-grid {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
+}
+
 /* ---------- SKILLS ---------- */
 
 
