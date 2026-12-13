@@ -655,6 +655,7 @@ body {
 
 /* ---------- SKILLS ---------- */
 
+
 .skills {
   padding: 3.5rem 0 4rem;
   background: linear-gradient(180deg, transparent 0%, var(--color-primary-soft) 100%);
@@ -689,33 +690,36 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.5rem;
   width: 128px;
   padding: 1rem 0.6rem 0.8rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: 18px;
   transition: transform var(--transition-fast), box-shadow var(--transition-fast),
-    background-color var(--transition-fast);
+    border-color var(--transition-fast);
 }
 
 .skill-item:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-medium);
-  background: var(--color-primary);
+  border-color: var(--color-primary);
 }
 
-.skill-icon {
-  font-size: 2rem;
+/* Official logos (img tags) */
+.skill-logo {
+  display: block;
   height: 44px;
-  display: flex;
-  align-items: center;
-  color: var(--color-primary);
-  transition: color var(--transition-fast), transform 0.2s ease;
+  width: auto;
+  max-width: 88px;
+  object-fit: contain;
+  background: #ffffff;      /* keeps JPG logos clean in dark mode */
+  border-radius: 10px;
+  padding: 4px;
+  transition: transform 0.2s ease;
 }
 
-.skill-item:hover .skill-icon {
-  color: var(--on-primary);
+.skill-item:hover .skill-logo {
   transform: scale(1.1);
 }
 
@@ -727,7 +731,7 @@ body {
 }
 
 .skill-item:hover .skill-label {
-  color: var(--on-primary);
+  color: var(--color-primary);
 }
 
 /* ================================PROJECTS PAGE================================ */
