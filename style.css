@@ -930,24 +930,90 @@ body {
   }
 }
 
-/* ---------- EARTH-TONED CONTOUR PANEL (paste at the very bottom of style.css) ---------- */
+/* ======================================================================
+   EARTH PALETTE + CONTOUR PANEL + HIGHLIGHTS
+   Paste at the very bottom of style.css.
+   (First delete the older block that starts "EARTH-TONED CONTOUR PANEL".)
+   ====================================================================== */
 
 :root {
-  --contour-1: #a4552b;
-  --contour-2: #6f8f5b;
-  --contour-3: #c9953c;
-  --frame: #5b3d28;
-  --stage-bg: #f4ecdd;
+  --color-bg: #ffffff;
+  --color-surface: #f8f7f2;
+  --color-text: #2e2a20;
+  --color-muted-text: #645d4a;
+  --color-primary: #6f6347;
+  --color-primary-hover: #574d36;
+  --color-primary-soft: #eceadf;
+  --color-accent: #6f6347;
+  --color-border: #e1ded6;
+  --color-footer-bg: #4a4130;
+  --on-primary: #ffffff;
+  --hero-tint: #eef0e2;
+
+  --contour-1: #6f6347;
+  --contour-2: #b5b896;
+  --contour-3: #968c6c;
+  --frame: #6f6347;
+  --stage-bg: #ebe8df;
 }
 
 [data-theme="dark"] {
-  --contour-1: #d58f5c;
-  --contour-2: #93b57d;
-  --contour-3: #e3b866;
-  --frame: #d2a77a;
-  --stage-bg: #2b251d;
+  --color-bg: #1d1a14;
+  --color-surface: #27231a;
+  --color-text: #f2efe6;
+  --color-muted-text: #cdc7b3;
+  --color-primary: #b5b896;
+  --color-primary-hover: #cfd1b2;
+  --color-primary-soft: #2f2c20;
+  --color-accent: #b5b896;
+  --color-border: #3a3629;
+  --color-footer-bg: #12100b;
+  --on-primary: #1d1a14;
+  --hero-tint: #2b2a1d;
+
+  --contour-1: #b5b896;
+  --contour-2: #8f8a6c;
+  --contour-3: #d9d4bd;
+  --frame: #b5b896;
+  --stage-bg: #2a261c;
 }
 
+/* soft sage glow behind the hero */
+.hero {
+  background:
+    radial-gradient(circle at 88% 12%, var(--hero-tint) 0, transparent 50%),
+    radial-gradient(circle at 4% 92%, var(--color-primary-soft) 0, transparent 40%);
+}
+
+/* buttons: fixes the invisible button text (".about a" was overriding it) */
+.btn-primary,
+.about a.btn,
+.project-card .btn.btn-small {
+  background-color: var(--color-primary);
+  color: var(--on-primary);
+  text-decoration: none;
+}
+
+.btn-primary:hover,
+.about a.btn:hover,
+.project-card .btn.btn-small:hover {
+  background-color: var(--color-primary-hover);
+  color: var(--on-primary);
+}
+
+/* project tags and filter in the same palette */
+.project-tags span {
+  border: 1px solid var(--contour-2);
+  background-color: var(--color-primary-soft);
+  color: var(--color-accent);
+}
+
+#semester-filter {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+/* ---------- Contour panel behind photo and icons ---------- */
 .photo-stage {
   position: relative;
   isolation: isolate;
@@ -981,6 +1047,45 @@ body {
 
 .photo-stage .social-row a {
   background: color-mix(in srgb, var(--color-surface) 88%, transparent);
+}
+
+/* ---------- Highlights under the About text ---------- */
+.about-highlights {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.about-highlights li {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 0.9rem;
+  padding: 0.8rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--contour-2);
+  border-radius: 14px;
+}
+
+.about-highlights .ah-year {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.about-highlights h3 {
+  margin: 0 0 0.15rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about .about-highlights p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.5;
 }
 
 @media (max-width: 768px) {
