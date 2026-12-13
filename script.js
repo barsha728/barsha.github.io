@@ -63,9 +63,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const words = [
     "Geomatics Engineer",
-    "GeoData Scientist",
-    "Web GIS Project Manager",
-    "Earth Observation Student",
+    "EO Analyst",
+    "Geospatial Project Manager",
+    "Cartographer",
   ];
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
     el.textContent = words[0];
