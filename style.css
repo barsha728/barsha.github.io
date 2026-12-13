@@ -930,19 +930,37 @@ body {
   }
 }
 
-/* ---------- CONTOURS ONLY BEHIND THE PHOTO (paste at the very bottom of style.css) ---------- */
+/* ---------- EARTH-TONED CONTOUR PANEL (paste at the very bottom of style.css) ---------- */
+
+:root {
+  --contour-1: #a4552b;
+  --contour-2: #6f8f5b;
+  --contour-3: #c9953c;
+  --frame: #5b3d28;
+  --stage-bg: #f4ecdd;
+}
+
+[data-theme="dark"] {
+  --contour-1: #d58f5c;
+  --contour-2: #93b57d;
+  --contour-3: #e3b866;
+  --frame: #d2a77a;
+  --stage-bg: #2b251d;
+}
 
 .photo-stage {
   position: relative;
   isolation: isolate;
   overflow: hidden;
   width: 100%;
-  max-width: 340px;
-  aspect-ratio: 1 / 1;
-  display: grid;
-  place-items: center;
-  border-radius: 42% 58% 55% 45% / 48% 44% 56% 52%;
-  background: var(--color-primary-soft);
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.3rem;
+  padding: 2.4rem 1.5rem 2rem;
+  border-radius: 44px;
+  background: var(--stage-bg);
   box-shadow: var(--shadow-medium);
 }
 
@@ -953,12 +971,20 @@ body {
 }
 
 .photo-stage .profile-card {
-  width: 64%;
-  max-width: none;
+  width: 68%;
+  max-width: 280px;
+}
+
+.photo-stage .social-row {
+  margin-top: 0;
+}
+
+.photo-stage .social-row a {
+  background: color-mix(in srgb, var(--color-surface) 88%, transparent);
 }
 
 @media (max-width: 768px) {
   .photo-stage {
-    max-width: 300px;
+    max-width: 360px;
   }
 }
