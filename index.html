@@ -54,9 +54,6 @@
     <!-- HERO / ABOUT -->
     <section class="hero" aria-labelledby="intro-title">
 
-      <!-- Interactive contour lines (drawn by script.js) -->
-      <canvas id="contours" class="hero-canvas" aria-hidden="true"></canvas>
-
       <div class="container">
 
         <header class="hero-header">
@@ -111,9 +108,13 @@
 
           <!-- RIGHT: PHOTO + SOCIAL ICONS -->
           <aside class="hero-side" aria-label="Profile and social links">
-            <figure class="profile-card">
-              <img src="images/barsha_photo.png" alt="Portrait of Barsha Bhattarai">
-            </figure>
+            <!-- Interactive contour lines live only behind the photo (drawn by script.js) -->
+            <div class="photo-stage">
+              <canvas id="contours" class="hero-canvas" aria-hidden="true"></canvas>
+              <figure class="profile-card">
+                <img src="images/barsha_photo.png" alt="Portrait of Barsha Bhattarai">
+              </figure>
+            </div>
 
             <div class="social-row">
               <a href="mailto:bhattaraibarsaa728@gmail.com" aria-label="Email Barsha" title="Email">
@@ -128,7 +129,7 @@
               </a>
             </div>
 
-            <p class="hero-hint">Move your cursor (or finger) over the hero to raise the terrain.</p>
+            <p class="hero-hint">Move your cursor (or finger) over the photo to raise the terrain.</p>
           </aside>
 
         </div>

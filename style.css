@@ -929,3 +929,36 @@ body {
     animation: none;
   }
 }
+
+/* ---------- CONTOURS ONLY BEHIND THE PHOTO (paste at the very bottom of style.css) ---------- */
+
+.photo-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  border-radius: 42% 58% 55% 45% / 48% 44% 56% 52%;
+  background: var(--color-primary-soft);
+  box-shadow: var(--shadow-medium);
+}
+
+.hero-canvas {
+  -webkit-mask-image: none;
+  mask-image: none;
+  opacity: 1;
+}
+
+.photo-stage .profile-card {
+  width: 64%;
+  max-width: none;
+}
+
+@media (max-width: 768px) {
+  .photo-stage {
+    max-width: 300px;
+  }
+}
