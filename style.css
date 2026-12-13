@@ -119,57 +119,93 @@ body {
 /* ---------- LOGO ---------- */
 .logo-link {
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.35rem;
+  align-items: center;
+  gap: 0.7rem;
   text-decoration: none;
-  font-family: "Poppins", system-ui, sans-serif;
-  font-size: 1.25rem;
-  line-height: 1;
-  letter-spacing: 0.01em;
   color: var(--color-text);
-  transition: transform var(--transition-fast);
 }
 
 .logo-mark {
-  width: 0.65rem;
-  height: 0.65rem;
-  border-radius: 50%;
-  align-self: center;
-  background: linear-gradient(135deg, var(--color-primary), var(--contour-3));
-  box-shadow: 0 0 0 3px var(--color-primary-soft);
-  transition: transform var(--transition-fast);
+  width: 38px;
+  height: 38px;
+  flex: none;
+  transition: transform 0.4s ease;
 }
 
-.logo-first {
-  font-weight: 700;
-  color: var(--frame);
+.logo-mark path {
+  fill: none;
+  stroke: var(--frame);
+  stroke-width: 1.8;
+  stroke-linejoin: round;
 }
 
-.logo-last {
-  font-weight: 300;
+.logo-mark path:nth-child(2) {
+  stroke: var(--contour-2);
+}
+
+.logo-mark .peak {
+  fill: var(--color-primary);
+  stroke: var(--color-primary);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  line-height: 1;
+}
+
+.logo-name {
+  font-family: "Poppins", system-ui, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--color-text);
 }
 
-.logo-link:hover {
-  transform: translateY(-1px);
+.logo-tag {
+  font-family: "Poppins", system-ui, sans-serif;
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-muted-text);
 }
 
 .logo-link:hover .logo-mark {
-  transform: scale(1.25);
+  transform: rotate(20deg);
+}
+
+.logo-link:hover .logo-name {
+  color: var(--color-primary);
 }
 
 .logo-link:focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 4px;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 @media (max-width: 480px) {
-  .logo-link {
-    font-size: 1.05rem;
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .logo-name {
+    font-size: 1rem;
+  }
+
+  .logo-tag {
+    display: none;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .logo-mark {
+    transition: none;
+  }
+}
 /* Nav */
 .main-nav {
   position: relative;
