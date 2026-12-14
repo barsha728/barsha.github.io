@@ -1421,3 +1421,57 @@ body {
     font-size: 1.6rem;
   }
 }
+
+
+/* ---------- PROJECTS PAGE (extras) ----------
+   
+
+/* filter, top right above the cards */
+.projects-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.6rem;
+}
+
+/* thumbnails: soft colour behind the image while it loads or is missing */
+.project-card .blog-card-image {
+  height: 200px;
+  background: var(--color-primary-soft);
+}
+
+/* message when the semester filter hides every card */
+.empty-note {
+  margin: 2rem 0 0;
+  padding: 1.4rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-muted-text);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+/* tool tags inside a project page */
+.eng-text .project-tags {
+  margin: 0 0 1.4rem;
+}
+
+.eng-text .project-tags span {
+  font-size: 0.78rem;
+}
+
+/* heading spacing for the stacked sections on a project page */
+.eng-text h2 + .project-tags,
+.eng-text h2 + p {
+  margin-top: 0;
+}
+
+.eng-text .project-tags + h2,
+.eng-text p + h2 {
+  margin-top: 1.8rem;
+}
+
+@media (max-width: 640px) {
+  .projects-toolbar {
+    justify-content: flex-start;
+  }
+}
