@@ -57,11 +57,11 @@
     <!-- Banner: breadcrumb + title (text is updated by the script at the bottom) -->
     <section class="page-hero">
       <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb" hidden>
           <ol id="crumbs"></ol>
         </nav>
         <h1 id="page-title" tabindex="-1">Engagements</h1>
-        <p id="page-sub">Community, leadership and the things I do beyond the maps.</p>
+        <p id="page-sub">Student life and activities alongside my studies.</p>
       </div>
     </section>
 
@@ -166,11 +166,12 @@
       const list = document.getElementById("view-list");
       const views = document.querySelectorAll(".eng-view");
       const crumbs = document.getElementById("crumbs");
+      const crumbNav = document.getElementById("breadcrumb");
       const titleEl = document.getElementById("page-title");
       const subEl = document.getElementById("page-sub");
 
       const LIST_TITLE = "Engagements";
-      const LIST_SUB = "Community, leadership and the things I do beyond the maps.";
+      const LIST_SUB = "Student life and activities alongside my studies.";
 
       function crumb(text, href, current) {
         const li = document.createElement("li");
@@ -196,7 +197,7 @@
         list.hidden = !!detail;
 
         crumbs.innerHTML = "";
-        crumb("Home", "index.html");
+        crumbNav.hidden = !detail;   /* breadcrumb only on the detail view */
         if (detail) {
           crumb("Engagements", "#");
           crumb(detail.dataset.crumb, "", true);
@@ -204,7 +205,6 @@
           subEl.textContent = detail.dataset.sub;
           document.title = detail.dataset.title + " | Barsha Bhattarai";
         } else {
-          crumb("Engagements", "", true);
           titleEl.textContent = LIST_TITLE;
           subEl.textContent = LIST_SUB;
           document.title = "Engagements | Barsha Bhattarai";
