@@ -47,7 +47,10 @@ document.addEventListener("DOMContentLoaded", () => {
   function applySemesterFilter() {
     const selected = filterSelect.value;
     cards.forEach((card) => {
-      const shouldShow = selected === "all" || card.dataset.semester === selected;
+      const label = card.querySelector(".blog-card-date");
+      const m = label ? label.textContent.match(/\d+/) : null;
+      const semester = m ? m[0] : card.dataset.semester;
+      const shouldShow = selected === "all" || semester === selected;
       card.style.display = shouldShow ? "" : "none";
     });
   }

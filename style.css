@@ -860,13 +860,30 @@ body {
 }
 
 #semester-filter {
-  padding: 0.35rem 1.8rem 0.35rem 0.75rem;
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 0.45rem 2.6rem 0.45rem 1rem;
   border-radius: 999px;
   border: 1px solid var(--color-border);
   background-color: var(--color-surface);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23607755' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 12px 8px;
   color: var(--color-text);
+  font: inherit;
   font-size: 0.85rem;
+  cursor: pointer;
   outline: none;
+}
+
+#semester-filter:focus-visible {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+[data-theme="dark"] #semester-filter {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23b5bb92' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
 .projects-grid {
