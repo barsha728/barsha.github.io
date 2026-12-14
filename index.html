@@ -4,18 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Barsha Bhattarai | Geomatics Engineer & GeoData Scientist</title>
-  <meta name="description"
-    content="Portfolio of Barsha Bhattarai, a geomatics engineer from Nepal working with GIS, remote sensing, UAVs and WebGIS. Erasmus Mundus scholar in the Copernicus Master in Digital Earth.">
+  <title>Engagements | Barsha Bhattarai</title>
+  <meta name="description" content="Community, leadership and student engagements by Barsha Bhattarai.">
   <link rel="icon" type="image/jpg" href="images/barsha.jpg">
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
-    rel="stylesheet">
-
-  <!-- Font Awesome for icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -32,7 +27,7 @@
           <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
             <path d="M20,3 C29,2 37,10 36,19 C35,29 27,37 18,36 C9,35 3,28 4,19 C5,10 12,4 20,3Z"/>
             <path d="M20,9 C26,8 31,13 30,19 C29,25 24,31 18,30 C12,29 9,24 10,19 C11,14 15,9 20,9Z"/>
-            <path class="peak" d="M20,14 C23,13.5 25.5,16 25,19.5 C24.5,23 21.5,25 18.5,24.5 C15.5,24 14.5,21 15,18.5 C15.5,16 17.5,14.3 20,14Z" aria-label="Mountain peak"/>
+            <path class="peak" d="M20,14 C23,13.5 25.5,16 25,19.5 C24.5,23 21.5,25 18.5,24.5 C15.5,24 14.5,21 15,18.5 C15.5,16 17.5,14.3 20,14Z"/>
           </svg>
           <span class="logo-text">
             <span class="logo-name">Barsha Bhattarai</span>
@@ -53,171 +48,178 @@
         </ul>
       </nav>
 
-      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-        🌙
-      </button>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
     </div>
   </header>
 
   <main>
-    <!-- HERO / ABOUT -->
-    <section class="hero" aria-labelledby="intro-title">
 
+    <!-- Banner: breadcrumb + title (text is updated by the script at the bottom) -->
+    <section class="page-hero">
       <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol id="crumbs"></ol>
+        </nav>
+        <h1 id="page-title" tabindex="-1">Engagements</h1>
+        <p id="page-sub">Community, leadership and the things I do beyond the maps.</p>
+      </div>
+    </section>
 
-        <header class="hero-header">
-          <p class="intro-eyebrow">Hi, I am</p>
-          <h1 id="intro-title">Barsha Bhattarai</h1>
-          <p class="intro-role">
-            <span class="sr-only">A Geomatics Engineer and GeoData Scientist</span>
-            <span id="typed" aria-hidden="true">Geomatics Engineer</span><span class="caret" aria-hidden="true"></span>
-          </p>
-        </header>
+    <!-- LIST VIEW -->
+    <section class="blog-section" id="view-list" aria-label="Engagements">
+      <div class="container">
+        <div class="blog-grid">
 
-        <div class="hero-body">
-
-          <!-- LEFT: ABOUT -->
-          <section class="about" aria-labelledby="about-title">
-            <h2 id="about-title">About Me</h2>
-
-            <p>
-              If you're looking for an interdisciplinary mind with a background in geomatics, a knack for spatial thinking, and an appetite for turning ideas into action, I'm your person.
-            </p>
-
-            <p>
-              I am a geomatics engineer from Nepal, currently an Erasmus Mundus scholar in the
-              <a href="https://master-cde.eu/" target="_blank" rel="noreferrer">Copernicus Master in Digital Earth (CDE)</a>,
-              program focusing on Geovisualization and Earth Observation at the
-              <a href="https://www.plus.ac.at/geoinformatik/?lang=en" target="_blank" rel="noreferrer">Paris Lodron University Salzburg</a>
-              and
-              <a href="https://www.upol.cz/en/" target="_blank" rel="noreferrer">Palacký University Olomouc</a>.
-            </p>
-
-            <p>
-              Always learning, questioning, experimenting, and finding new ways to connect ideas with impact.
-            </p>
-            
-            <div class="hero-buttons">
-              <a href="projects.html" class="btn btn-primary">My Projects</a>
-              <!-- The PDF in your repo must have exactly this file name (capital letters count) -->
-              <a href="CV_Barsha.pdf" class="btn btn-primary" target="_blank" rel="noreferrer">View my CV</a>
+          <article class="blog-card">
+            <figure class="blog-card-image">
+              <img src="images/blog.jpg"
+                alt="Members of the Student Board of the Copernicus Master in Digital Earth gathered together"
+                loading="lazy">
+              <figcaption class="card-credit">Photo: EM CDE, via LinkedIn</figcaption>
+            </figure>
+            <div class="blog-card-body">
+              <span class="tag">Leadership</span>
+              <h2 class="blog-card-title">Class Representative, Student Board</h2>
+              <p class="blog-card-excerpt">
+                Recently elected as a class representative for Geovisualisation, staying connected with
+                classmates and the Student Board.
+              </p>
+              <div class="blog-card-meta">
+                <span class="blog-card-date">2026 · Ongoing</span>
+                <a class="blog-card-link" href="#student-board">Read more →</a>
+              </div>
             </div>
-          </section>
+          </article>
 
-          <!-- RIGHT: PHOTO + SOCIAL ICONS -->
-          <aside class="hero-side" aria-label="Profile and social links">
-            <!-- Interactive contour lines live behind the photo and icons (drawn by script.js) -->
-            <div class="photo-stage">
-              <canvas id="contours" class="hero-canvas" aria-hidden="true"></canvas>
-              <figure class="profile-card">
-                <img src="images/barsha.jpg" alt="Portrait of Barsha Bhattarai">
-              </figure>
-
-            <div class="social-row">
-              <a href="mailto:bhattaraibarsaa728@gmail.com" aria-label="Email Barsha" title="Email">
-                <i class="fa-solid fa-envelope"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/barsha-bhattarai-4a651a31b/" target="_blank" rel="noreferrer"
-                aria-label="LinkedIn" title="LinkedIn">
-                <i class="fa-brands fa-linkedin-in"></i>
-              </a>
-              <a href="https://github.com/barsha728" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-            </div>
-
-          </aside>
+          <!-- Placeholder for the next engagement; delete when you add a real one -->
+          <article class="blog-card soon">
+            <p>More engagements coming soon</p>
+          </article>
 
         </div>
       </div>
     </section>
 
-    <!-- EDUCATION & EXPERIENCE -->
-     <section class="journey" aria-labelledby="journey-title">
+    <!-- DETAIL VIEW: Student Board (shown when the address ends in #student-board) -->
+    <article class="eng-view" id="view-student-board" hidden
+      data-crumb="Student Board"
+      data-title="Class Representative, Student Board"
+      data-sub="Copernicus Master in Digital Earth · Geovisualisation &amp; Geocommunication · 2026 – Ongoing">
       <div class="container">
-        <h2 id="journey-title">Education &amp; Experience</h2>
-        <div class="journey-grid">
-          <div class="journey-col">
-            <h3>Education</h3>
-            <ul class="timeline">
-              <li class="current">
-                <span class="tl-title">Copernicus Master in Digital Earth</span>
-                <span class="tl-meta">University of Salzburg, Palacký University Olomouc | 2026 – Present</span>
-              </li>
-              <li>
-                <span class="tl-title">Bachelor's in Geomatics Engineering</span>
-                <span class="tl-meta">Kathmandu University | 2019 – 2024</span>
-              </li>
-            </ul>
+        <div class="eng-layout">
+
+          <div class="eng-text">
+            <h2>A new role</h2>
+
+            <p>
+              I was recently elected as a class representative for Geovisualisation. It's a new role, and I'm still
+              finding my feet, but I'm looking forward to contributing to our student experience in small, practical
+              ways.
+            </p>
+
+            <p>
+              For me, the role is mainly about staying connected with classmates, listening to their questions and
+              feedback, and communicating these to the Student Board. It also involves sharing information, helping
+              coordinate activities and plans, and maintaining a connection with the Geodata (Geocommunication)
+              student community, particularly as we prepare to continue our second year in different countries.
+            </p>
+
+            <p class="eng-note">
+              This page is a work in progress. I'll update it along the way as I get more involved and see how the
+              role develops.
+            </p>
+
+            <a class="btn btn-outline" href="#">← Back to all engagements</a>
           </div>
-          
-          <div class="journey-col">
-            <h3>Work Experience</h3>
-            <ul class="timeline">
-              <li>
-                <span class="tl-title">Project Manager</span>
-                <span class="tl-meta">Naxa Pvt. Ltd. | Apr 2025 – Apr 2026</span>
-              </li>
-              <li>
-                <span class="tl-title">GIS & Remote Sensing Instructor</span>
-                <span class="tl-meta">Phutung Secondary School | Jun 2024 – Apr 2025</span>
-              </li>
-              <li>
-                <span class="tl-title">GIS Analyst Intern</span>
-                <span class="tl-meta">Kathmandu Living Labs | Mar – Apr 2024</span>
-              </li>
-              <li>
-                <span class="tl-title">GIS Analyst</span>
-                <span class="tl-meta">Banepa Municipality | Nov 2023</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- SKILLS -->
-     <section class="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <h2 id="skills-title">My Skills</h2>
-        <p class="skills-subtitle">WHAT I AM WELL CONVERSANT WITH</p>
-        
-        <div class="skills-icons">
-          <div class="skill-item"><img class="skill-logo" src="images/logo_arcgis_pro.png" alt="" loading="lazy"><span class="skill-label">ArcGIS Pro</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_qgis.png" alt="" loading="lazy"><span class="skill-label">QGIS</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_gee.png" alt="" loading="lazy"><span class="skill-label">Google Earth Engine</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_google_earth_pro.png" alt="" loading="lazy"><span class="skill-label">Google Earth Pro</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_snap.jpg" alt="" loading="lazy"><span class="skill-label">SNAP</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_envi.jpg" alt="" loading="lazy"><span class="skill-label">ENVI</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_ecognition.png" alt="" loading="lazy"><span class="skill-label">eCognition</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_pix4d.png" alt="" loading="lazy"><span class="skill-label">Pix4D</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_python.png" alt="" loading="lazy"><span class="skill-label">Python</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_r.png" alt="" loading="lazy"><span class="skill-label">R</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_maputnik.png" alt="" loading="lazy"><span class="skill-label">Maputnik</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_figma.png" alt="" loading="lazy"><span class="skill-label">Figma</span></div>
-          <div class="skill-item"><img class="skill-logo" src="images/logo_github.png" alt="" loading="lazy"><span class="skill-label">GitHub</span></div>
+          <figure class="eng-photo">
+            <img src="images/blog.jpg"
+              alt="Members of the Student Board of the Copernicus Master in Digital Earth gathered together">
+            <figcaption>
+              Copernicus Master in Digital Earth, Edition 3<br>
+              Photo: <a href="https://www.linkedin.com/in/em-cde-b55780171/" target="_blank" rel="noreferrer">EM CDE</a>, via LinkedIn
+            </figcaption>
+          </figure>
+
         </div>
       </div>
-    </section>
+    </article>
 
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-
       <p class="footer-text">© 2026 Barsha Bhattarai • All Rights Reserved</p>
-
       <div class="footer-logos">
         <img src="images/EU_cofunded-1.png" alt="Co-funded by the European Union">
-        <img src="images/UNI_SBG_WBM_SafeZone_linksb_Farbe_RZ.jpg" alt="PLUS">
-        <img src="images/UP_logo_horizont_en.jpg" alt="UPOL">
+        <img src="images/UNI_SBG_WBM_SafeZone_linksb_Farbe_RZ.jpg" alt="Paris Lodron University Salzburg">
+        <img src="images/UP_logo_horizont_en.jpg" alt="Palacký University Olomouc">
       </div>
-
     </div>
   </footer>
 
   <script src="script.js"></script>
+
+  <!-- Switches between the list and the detail views, and updates the breadcrumb -->
+  <script>
+    (function () {
+      const list = document.getElementById("view-list");
+      const views = document.querySelectorAll(".eng-view");
+      const crumbs = document.getElementById("crumbs");
+      const titleEl = document.getElementById("page-title");
+      const subEl = document.getElementById("page-sub");
+
+      const LIST_TITLE = "Engagements";
+      const LIST_SUB = "Community, leadership and the things I do beyond the maps.";
+
+      function crumb(text, href, current) {
+        const li = document.createElement("li");
+        if (current) {
+          const s = document.createElement("span");
+          s.textContent = text;
+          s.setAttribute("aria-current", "page");
+          li.appendChild(s);
+        } else {
+          const a = document.createElement("a");
+          a.textContent = text;
+          a.href = href;
+          li.appendChild(a);
+        }
+        crumbs.appendChild(li);
+      }
+
+      function route(first) {
+        const key = location.hash.replace("#", "");
+        const detail = key ? document.getElementById("view-" + key) : null;
+
+        views.forEach(function (v) { v.hidden = v !== detail; });
+        list.hidden = !!detail;
+
+        crumbs.innerHTML = "";
+        crumb("Home", "index.html");
+        if (detail) {
+          crumb("Engagements", "#");
+          crumb(detail.dataset.crumb, "", true);
+          titleEl.textContent = detail.dataset.title;
+          subEl.textContent = detail.dataset.sub;
+          document.title = detail.dataset.title + " | Barsha Bhattarai";
+        } else {
+          crumb("Engagements", "", true);
+          titleEl.textContent = LIST_TITLE;
+          subEl.textContent = LIST_SUB;
+          document.title = "Engagements | Barsha Bhattarai";
+        }
+
+        if (!first) {
+          window.scrollTo(0, 0);
+          titleEl.focus({ preventScroll: true });
+        }
+      }
+
+      window.addEventListener("hashchange", function () { route(false); });
+      route(true);
+    })();
+  </script>
 </body>
 
 </html>
