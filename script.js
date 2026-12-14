@@ -141,7 +141,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (sx >= 0) { sx += (mx - sx) * 0.12; sy += (my - sy) * 0.12; }
     amp += (ampTarget - amp) * 0.08;
-    if (!still) T += 0.0015;
+    if (!still) T += 0.009;
 
     const s = W / (cols - 1), k = H / (rows - 1);
 
