@@ -1475,3 +1475,65 @@ body {
     justify-content: flex-start;
   }
 }
+
+/* ---------- PAST PROJECTS PANEL (projects page) ----------
+
+.past-projects {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 3.5rem;
+  padding: 2rem 2.4rem;
+  border: 1px solid var(--color-border);
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 92% 8%, var(--glow-sand) 0, transparent 55%),
+    radial-gradient(circle at 4% 100%, var(--glow-sage) 0, transparent 50%),
+    var(--color-surface);
+}
+
+.past-eyebrow {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted-text);
+}
+
+.past-projects h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
+  color: var(--color-primary);
+}
+
+.past-projects p {
+  margin: 0;
+  max-width: 52ch;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--color-muted-text);
+}
+
+.past-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  white-space: nowrap;
+}
+
+.past-btn i {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 700px) {
+  .past-projects {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.4rem;
+    padding: 1.6rem;
+  }
+}
